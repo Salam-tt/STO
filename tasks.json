@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Task 1",
+        "description": "Test Task",
+        "deadline": "2026-05-10",
+        "priority": "High",
+        "status": "ToDo"
+    },
+    {
+        "id": 2,
+        "title": "Task 2",
+        "description": "Test Task",
+        "deadline": "2026-05-11",
+        "priority": "Medium",
+        "status": "ToDo"
+    },
+    {
+        "id": 3,
+        "title": "Task 3",
+        "description": "Test Task",
+        "deadline": "2026-05-12",
+        "priority": "Low",
+        "status": "ToDo"
+    },
+    {
+        "id": 4,
+        "title": "Task 4",
+        "description": "Test Task",
+        "deadline": "2026-05-13",
+        "priority": "High",
+        "status": "ToDo"
+    },
+    {
+        "id": 5,
+        "title": "Task 5",
+        "description": "Test Task",
+        "deadline": "2026-05-14",
+        "priority": "Medium",
+        "status": "ToDo"
+    }
+]
